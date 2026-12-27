@@ -158,7 +158,7 @@ Instructions:
 
 **Direct Source ZIP URL:**
 
-[INSERT YOUR SOURCE ZIP URL OR GITHUB RELEASE LINK]
+https://github.com/clis013/tictactoe-colour/archive/refs/heads/main.zip
 
 ## 10. Testing and Verification
 
@@ -181,10 +181,10 @@ Actual observed results and pass/fail statuses are recorded in the team's testin
 
 | Team Member | Assigned Role | Contribution |
 |---|---|---|
-| [Name 1] | Rules Designer | Designed and documented the game rules. |
-| [Name 2] | Search Engineer | Implemented the game engine and Alpha-Beta Pruning algorithm. |
-| [Name 3] | GUI Developer | Developed the HTML, CSS and JavaScript interface. |
-| [Name 4] | Tester / Release Lead | Tested the game and managed the GitHub release. |
+| Crystal Yap Wen Jing | Rules Designer / Release Lead | Designed and documented the game rules, and release game |
+| Sam Wei Leng | Search Engineer | Implemented the game engine and Alpha-Beta Pruning algorithm. |
+| Tan Jian Xin | GUI Developer | Developed the HTML, CSS and JavaScript interface. |
+| Nicole Lee | Tester | Tested the game and record test results |
 
 *For a three-person team, combine GUI Developer and Tester / Release Lead.*
 
