@@ -134,13 +134,13 @@ It verifies that both algorithms return the same optimal move and evaluation sco
 
 **Public Repository URL:**
 
-[INSERT YOUR PUBLIC GITHUB REPOSITORY URL]
+https://github.com/clis013/tictactoe-colour/
 
 ## 8. Live GitHub Pages Website
 
 **Live Game URL:**
 
-[INSERT YOUR ACTUAL GITHUB PAGES URL]
+https://clis013.github.io/tictactoe-colour/
 
 The website is published using GitHub Pages from the `main` branch and the repository root folder.
 
