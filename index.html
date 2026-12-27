@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>Colour Clash Tic-Tac-Toe</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./engine.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">A two-condition strategy game</p>
+        <h1>Colour Clash <span>Tic-Tac-Toe</span></h1>
+        <p class="subtitle">Win with three of your shapes, or three pieces of the same colour.</p>
+      </div>
+      <button id="restartTop" class="button button-quiet" type="button">↻ Restart</button>
+    </header>
+
+    <section class="game-layout" aria-label="Game">
+      <div class="play-panel">
+        <div class="turn-row">
+          <div>
+            <p class="eyebrow">Current turn</p>
+            <h2 id="turnHeading">Your turn · O</h2>
+          </div>
+          <span id="turnPill" class="pill human-pill">You · O</span>
+        </div>
+
+        <div class="colour-picker">
+          <span class="field-label">Choose your colour</span>
+          <div class="colour-options" role="group" aria-label="Choose piece colour">
+            <button class="colour-choice selected" data-color="Red" type="button" aria-pressed="true">
+              <span class="swatch red"></span> Red
+            </button>
+            <button class="colour-choice" data-color="Blue" type="button" aria-pressed="false">
+              <span class="swatch blue"></span> Blue
+            </button>
+          </div>
+        </div>
+
+        <div id="board" class="board" role="group" aria-label="Tic-Tac-Toe board">
+          <button class="cell" data-index="0" type="button" aria-label="Cell 1, empty"></button>
+          <button class="cell" data-index="1" type="button" aria-label="Cell 2, empty"></button>
+          <button class="cell" data-index="2" type="button" aria-label="Cell 3, empty"></button>
+          <button class="cell" data-index="3" type="button" aria-label="Cell 4, empty"></button>
+          <button class="cell" data-index="4" type="button" aria-label="Cell 5, empty"></button>
+          <button class="cell" data-index="5" type="button" aria-label="Cell 6, empty"></button>
+          <button class="cell" data-index="6" type="button" aria-label="Cell 7, empty"></button>
+          <button class="cell" data-index="7" type="button" aria-label="Cell 8, empty"></button>
+          <button class="cell" data-index="8" type="button" aria-label="Cell 9, empty"></button>
+        </div>
+
+        <div id="message" class="message" role="status" aria-live="polite">
+          Choose Red or Blue, then select an empty square.
+        </div>
+        <div class="actions">
+          <button id="restart" class="button button-primary" type="button">New game</button>
+        </div>
+      </div>
+
+      <aside class="side-panel">
+        <section class="info-card">
+          <h3>How to play</h3>
+          <ol>
+            <li>You play <strong>O</strong>; the computer plays <strong>X</strong>.</li>
+            <li>Choose Red or Blue before placing your shape.</li>
+            <li>Take turns placing a piece in an empty cell.</li>
+            <li>Three of your shapes in a line wins.</li>
+            <li>Three pieces of one colour in a line also wins for the player who placed the final piece.</li>
+          </ol>
+        </section>
+
+        <section class="info-card">
+          <h3>Search feedback</h3>
+          <p class="small-note">The computer uses Alpha-Beta Pruning to choose its move.</p>
+          <div class="metric"><span>AI evaluation</span><strong id="aiScore">—</strong></div>
+          <div class="metric"><span>Search nodes visited</span><strong id="nodesVisited">—</strong></div>
+          <div class="metric"><span>Sibling branches skipped</span><strong id="branchesPruned">—</strong></div>
+          <p id="searchExplanation" class="search-explanation">Search statistics appear after the computer moves.</p>
+        </section>
+
+        <section class="info-card legend-card">
+          <h3>Piece key</h3>
+          <div class="legend-item"><span class="legend-piece red-text">O</span><span>Red O</span></div>
+          <div class="legend-item"><span class="legend-piece blue-text">X</span><span>Blue X</span></div>
+          <p class="small-note">Shape identifies the player. Colour is chosen independently on every turn.</p>
+        </section>
+      </aside>
+    </section>
+    <footer>Colour Clash Tic-Tac-Toe · Built with HTML, CSS and JavaScript · No external dependencies</footer>
+  </main>
+</body>
+</html>
